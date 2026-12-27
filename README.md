@@ -1,124 +1,122 @@
-# Adventure Works – Sales Performance Dashboard
+# AdventureWorks Business Analysis Dashboard \| Power BI
 
 ## Project Overview
 
-This project is an interactive **Sales Performance Dashboard** developed using **Microsoft Power BI**. It explores sales, orders, product performance, regional performance, and product returns through interactive reports.
+This project is an interactive **Power BI business analysis dashboard**
+built using the AdventureWorks dataset. It explores business performance
+across revenue, profit, orders, returns, product performance,
+geographical territories, and customer information.
 
-This is a hands-on data analytics project completed as part of my learning in Data Analytics.
-
-## Project Objectives
-
-- Monitor key sales performance indicators (KPIs).
-- Explore monthly sales and order trends.
-- Compare sales performance across products and categories.
-- Review sales performance across regions.
-- Monitor product returns and return rate.
-- Present business information through interactive visualisations.
-
-## Tools and Technologies
-
-- **Power BI Desktop** – dashboard development and data visualisation
-- **Power Query** – data cleaning and transformation
-- **DAX** – measures and KPI calculations
-- **CSV files** – source datasets
-
-## Dataset
-
-The project uses 10 CSV files:
-
-1. AdventureWorks Calendar Lookup
-2. AdventureWorks Customer Lookup
-3. AdventureWorks Product Categories
-4. AdventureWorks Product Lookup
-5. AdventureWorks Product Subcategories
-6. AdventureWorks Returns Data
-7. AdventureWorks Sales Data 2020
-8. AdventureWorks Sales Data 2021
-9. AdventureWorks Sales Data 2022
-10. AdventureWorks Territory Lookup
-
-The sales data for 2020, 2021, and 2022 was appended in Power Query, resulting in a consolidated sales table with **56,046 rows**.
-
-The source files are available in the [`Dataset`](Dataset/) folder.
-
-## Data Preparation
-
-Data preparation was carried out in Power Query. The main activities included:
-
-- Importing the CSV source files into Power BI.
-- Appending the 2020, 2021, and 2022 sales data.
-- Reviewing and assigning appropriate data types.
-- Checking column quality and missing values.
-- Preparing lookup tables for the data model.
-- Creating relationships between relevant tables.
-
-## Dashboard Features
-
-The report includes:
-
-- KPI cards for key sales and return metrics.
-- Monthly revenue and order analysis.
-- Monthly returns analysis.
-- Product and category performance visuals.
-- Region-wise sales analysis.
-- Interactive slicers and filters.
-- Bookmarks and navigation buttons.
-- Drill-through for more detailed analysis.
-
-## DAX and Measures
-
-DAX measures were created to support the dashboard analysis, including:
-
-- Total Sales
-- Total Returns
-- Net Sales
-- Total Orders
-- Total Products Sold
-- Return Rate
-- Percentage of Total Sales
-- Total Revenue
-
-Example measure used for return rate:
-
-```DAX
-Return_Rate =
-DIVIDE([Total_Return], [Total_Sales], 0)
-```
-
-## Skills Demonstrated
-
-- Data cleaning and transformation
-- Data modelling
-- DAX measures
-- KPI development
-- Data visualisation
-- Interactive dashboard development
-- Business analysis and reporting
+The report contains four main pages: - **Dashboard** -- overall
+performance overview. - **Map Analysis** -- geographical analysis using
+territory information. - **Product Details** -- product-level
+performance and target comparisons. - **Customers Details** -- customer
+metrics and customer-profile analysis.
 
 ## Repository Structure
 
-```text
-Power-BI-Projects/
-├── Harshitha_D_AdventureWorks_Project(4).pbix
+``` text
+Power-BI-AdventureWorks-Analysis/
+│
+├── Project/
+│   └── AdventureWorks_Dashboard.pbix
+│
 ├── Dataset/
-│   ├── AdventureWorks Calendar Lookup.csv
-│   ├── AdventureWorks Customer Lookup.csv
-│   ├── AdventureWorks Product Categories.csv
-│   ├── AdventureWorks Product Lookup.csv
-│   ├── AdventureWorks Product Subcategories.csv
-│   ├── AdventureWorks Returns Data.csv
-│   ├── AdventureWorks Sales Data 2020.csv
-│   ├── AdventureWorks Sales Data 2021.csv
-│   ├── AdventureWorks Sales Data 2022.csv
-│   └── AdventureWorks Territory Lookup.csv
+│   ├── customers.csv
+│   ├── products.csv
+│   ├── sales.csv
+│   └── ... (add the actual source files used by your PBIX)
+│
+├── Screenshots/
+│   ├── Dashboard.png
+│   ├── Map_Analysis.png
+│   ├── Product_Details.png
+│   └── Customer_Details.png
+│
+├── Reports/
+│   ├── PowerBI_Executive_Report.pdf
+│   └── PowerBI_Project_Report.pdf
+│
 └── README.md
 ```
 
-## Conclusion
+> **Important:** The filenames shown inside `Dataset/` are examples.
+> Replace them with the exact files used by your Power BI model. If your
+> report uses a database connection rather than local files, document
+> the source and connection requirements instead of adding placeholder
+> data files.
 
-This project gave me practical experience in taking raw CSV data through data preparation and modelling, creating DAX measures, and building an interactive Power BI dashboard. It helped me practise presenting business data in a clear and useful way.
+## Report Pages
 
----
+### 1. Dashboard
 
-**Project type:** Data Analytics | Business Intelligence  
-**Primary tool:** Microsoft Power BI
+Provides a high-level view of business performance through measures and
+visuals related to: - Total Revenue - Total Profit - Total Orders -
+Total Returns - Returns Rate - Product performance and revenue/order
+trends
+
+### 2. Map Analysis
+
+Provides a geographical view using territory information, including
+country and continent fields, to explore business performance by
+location.
+
+### 3. Product Details
+
+Focuses on product-level performance and includes analysis involving: -
+Total Revenue and Total Profit - Adjusted Profit - Revenue and profit
+targets - Total Orders and target orders - Product selection and price
+adjustment percentage
+
+### 4. Customers Details
+
+Explores customer information and purchasing performance, including: -
+Total Customers - Total Revenue - Total Orders - Average Revenue per
+Customer - Customer analysis by occupation and income level -
+Customer-level detail views
+
+## Tools and Technologies
+
+-   **Power BI Desktop** -- report development and interactive
+    visualizations
+-   **DAX** -- measures and business calculations
+-   **AdventureWorks dataset** -- business data source
+-   **Power Query** -- data preparation and transformation, if used in
+    the project
+
+## Key Measures
+
+The report model includes measures such as: - Total Revenue - Total
+Profit - Adjusted Profit - Total Orders - Total Returns - Returns Rate -
+Average Revenue per Customer - Target Revenue - Target Profit - Target
+Orders - Previous Month Revenue - Previous Month Returns
+
+## How to Use
+
+1.  Clone or download this repository.
+2.  Open `Project/AdventureWorks_Dashboard.pbix` in Power BI Desktop.
+3.  If prompted, configure the required data source or file paths.
+4.  Refresh the data model.
+5.  Explore the four report pages using the available filters, slicers,
+    and interactive visuals.
+
+## Dataset and Attribution
+
+Add the original dataset source, license, and attribution here before
+publishing. Upload only data that you are permitted to redistribute. If
+the PBIX uses a database or another external source, explain how users
+can obtain access and configure the connection.
+
+## Project Objective
+
+The objective of this project is to transform business data into an
+interactive analytical report and explore sales, profitability, product,
+territory, and customer performance using Power BI.
+
+## Notes
+
+-   The `.pbix` file is the main interactive project deliverable.
+-   Screenshots provide a quick preview of each report page.
+-   PDF reports provide executive and detailed project documentation.
+-   Exact KPI results should be verified in Power BI Desktop after
+    refreshing the model.
